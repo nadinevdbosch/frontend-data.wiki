@@ -4,6 +4,7 @@
 * [Onderzoeksvragen](https://github.com/nadinevdbosch/functional-programming/wiki/Onderzoeksvragen)
 * [Datasets en variabelen](https://github.com/nadinevdbosch/functional-programming/wiki/Datasets-en-variabelen)
 * [Schetsen](https://github.com/nadinevdbosch/functional-programming/wiki/Schetsen)
+* [Data opschonen - wiki](https://github.com/nadinevdbosch/frontend-data/wiki/Data-opschonen---survey)
 
 ## :pencil2: Oefenen
 * [Basic data structures ](https://github.com/nadinevdbosch/functional-programming/wiki/FreeCodeCamp-basic-data-structures)

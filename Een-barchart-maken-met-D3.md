@@ -23,3 +23,5 @@ g.selectAll('rect').data(data) // Hier zijn nog 0 rectangles
   	.enter().append('rect') // Hier maakt hij voor elk datapunt een rectangle aan
 };
 ```
+
+![barchart](https://github.com/nadinevdbosch/frontend-data/blob/main/images/barchart-curran)

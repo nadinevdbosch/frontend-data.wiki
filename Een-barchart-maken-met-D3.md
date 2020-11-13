@@ -24,4 +24,4 @@ g.selectAll('rect').data(data) // Hier zijn nog 0 rectangles
 };
 ```
 
-![barchart](https://github.com/nadinevdbosch/frontend-data/blob/main/images/barchart-curran)
+![barchart](https://github.com/nadinevdbosch/frontend-data/blob/main/images/barchart-curran.png)
